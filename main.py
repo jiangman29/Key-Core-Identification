@@ -5,16 +5,16 @@
 
 import os
 import shutil
-from code_chinese_clean import config_en as config
+from Code import config_en as config
 
-from code_chinese_clean.other import get_userdict
-from code_chinese_clean.spo_chinese import generate_spo
-from code_chinese_clean.spo_en import clean_spo_en
-from code_chinese_clean.voc import build_voc
-from code_chinese_clean.vector_by_bert import generate_bert_vector
-from code_chinese_clean.kmeans_merge_synonyms import build_voc2RepresentativeWord
-from code_chinese_clean.build_graph import build_net
-from code_chinese_clean import post_out
+from Code.other import get_userdict
+from Code.spo_chinese import generate_spo
+from Code.spo_en import clean_spo_en
+from Code.voc import build_voc
+from Code.vector_by_bert import generate_bert_vector
+from Code.kmeans_merge_synonyms import build_voc2RepresentativeWord
+from Code.build_graph import build_net
+from Code import post_out
 
 # 获取当前脚本所在的目录
 current_directory = os.path.dirname(os.path.abspath(__file__))
